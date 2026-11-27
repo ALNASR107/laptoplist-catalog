@@ -1,0 +1,1586 @@
+{
+  "catalogVersion": 1,
+  "generatedAt": "2026-11-27T00:12:36.734387Z",
+  "deviceCount": 45,
+  "note": "LaptopList remote catalog. Prices are global launch reference prices in USD. See catalog-update.md.",
+  "devices": [
+    {
+      "id": "macbook-air-13-m4",
+      "brand": "Apple",
+      "model": "MacBook Air 13 M4",
+      "cpu": "Apple M4 10-core",
+      "gpu": "Integrated 10-core GPU",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 256,
+      "storageLabel": "256GB SSD",
+      "display": "13.6\" 2560x1664 Liquid Retina 60Hz",
+      "screenInch": 13.6,
+      "battery": "18h",
+      "weightKg": 1.24,
+      "os": "macOS",
+      "colors": [
+        "Silver",
+        "Sky Blue",
+        "Starlight",
+        "Midnight"
+      ],
+      "priceUsd": 999.0,
+      "categories": [
+        "ultrabook",
+        "student"
+      ],
+      "year": 2025,
+      "score": 4.8,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 999.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2025-01-15"
+        }
+      ]
+    },
+    {
+      "id": "macbook-air-15-m4",
+      "brand": "Apple",
+      "model": "MacBook Air 15 M4",
+      "cpu": "Apple M4 10-core",
+      "gpu": "Integrated 10-core GPU",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 256,
+      "storageLabel": "256GB SSD",
+      "display": "15.3\" 2880x1864 Liquid Retina 60Hz",
+      "screenInch": 15.3,
+      "battery": "18h",
+      "weightKg": 1.51,
+      "os": "macOS",
+      "colors": [
+        "Silver",
+        "Sky Blue",
+        "Starlight",
+        "Midnight"
+      ],
+      "priceUsd": 1299.0,
+      "categories": [
+        "ultrabook"
+      ],
+      "year": 2025,
+      "score": 4.8,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1299.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2025-01-15"
+        }
+      ]
+    },
+    {
+      "id": "macbook-pro-14-m4-pro",
+      "brand": "Apple",
+      "model": "MacBook Pro 14 M4 Pro",
+      "cpu": "Apple M4 Pro 12-core",
+      "gpu": "Integrated 16-core GPU",
+      "dedicatedGpu": false,
+      "ramGb": 24,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14.2\" 3024x1964 Liquid Retina XDR 120Hz",
+      "screenInch": 14.2,
+      "battery": "22h",
+      "weightKg": 1.61,
+      "os": "macOS",
+      "colors": [
+        "Silver",
+        "Space Black"
+      ],
+      "priceUsd": 1999.0,
+      "categories": [
+        "business"
+      ],
+      "year": 2024,
+      "score": 4.9,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1999.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "dell-xps-13-9345",
+      "brand": "Dell",
+      "model": "XPS 13 9345 Snapdragon X Plus",
+      "cpu": "Snapdragon X Plus",
+      "gpu": "Integrated Adreno",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "13.4\" FHD+ 120Hz",
+      "screenInch": 13.4,
+      "battery": "27h",
+      "weightKg": 1.19,
+      "os": "Windows 11",
+      "colors": [
+        "Platinum",
+        "Graphite"
+      ],
+      "priceUsd": 1299.0,
+      "categories": [
+        "ultrabook"
+      ],
+      "year": 2024,
+      "score": 4.5,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1299.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "dell-xps-13-9350",
+      "brand": "Dell",
+      "model": "XPS 13 9350 Intel",
+      "cpu": "Intel Core Ultra 7 258V",
+      "gpu": "Integrated Intel Arc",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "13.4\" 2.8K OLED",
+      "screenInch": 13.4,
+      "battery": "12h",
+      "weightKg": 1.18,
+      "os": "Windows 11",
+      "colors": [
+        "Platinum",
+        "Graphite"
+      ],
+      "priceUsd": 1149.0,
+      "categories": [
+        "ultrabook"
+      ],
+      "year": 2025,
+      "score": 4.6,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1149.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2025-01-15"
+        }
+      ]
+    },
+    {
+      "id": "thinkpad-x1-carbon-g13",
+      "brand": "Lenovo",
+      "model": "ThinkPad X1 Carbon Gen 13",
+      "cpu": "Intel Core Ultra 7 258V",
+      "gpu": "Integrated Intel Arc",
+      "dedicatedGpu": false,
+      "ramGb": 32,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14\" 2.8K OLED",
+      "screenInch": 14.0,
+      "battery": "14h",
+      "weightKg": 1.08,
+      "os": "Windows 11",
+      "colors": [
+        "Black"
+      ],
+      "priceUsd": 1449.0,
+      "categories": [
+        "business"
+      ],
+      "year": 2025,
+      "score": 4.8,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1449.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2025-01-15"
+        }
+      ]
+    },
+    {
+      "id": "rog-zephyrus-g14-2025",
+      "brand": "ASUS",
+      "model": "ROG Zephyrus G14 2025 GA403WM",
+      "cpu": "AMD Ryzen AI 9 HX 370",
+      "gpu": "NVIDIA RTX 5060",
+      "dedicatedGpu": true,
+      "ramGb": 32,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "14\" 3K OLED 120Hz",
+      "screenInch": 14.0,
+      "battery": "8h",
+      "weightKg": 1.5,
+      "os": "Windows 11",
+      "colors": [
+        "Eclipse Gray",
+        "Platinum White"
+      ],
+      "priceUsd": 1999.0,
+      "categories": [
+        "gaming"
+      ],
+      "year": 2025,
+      "score": 4.7,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1999.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2025-01-15"
+        }
+      ]
+    },
+    {
+      "id": "rog-zephyrus-g16-2025",
+      "brand": "ASUS",
+      "model": "ROG Zephyrus G16 2025",
+      "cpu": "AMD Ryzen AI 9 HX 370",
+      "gpu": "NVIDIA RTX 5070 Ti",
+      "dedicatedGpu": true,
+      "ramGb": 32,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "16\" 2.5K OLED 240Hz",
+      "screenInch": 16.0,
+      "battery": "8h",
+      "weightKg": 1.95,
+      "os": "Windows 11",
+      "colors": [
+        "Eclipse Gray",
+        "Platinum White"
+      ],
+      "priceUsd": 2199.0,
+      "categories": [
+        "gaming"
+      ],
+      "year": 2025,
+      "score": 4.7,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 2199.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2025-01-15"
+        }
+      ]
+    },
+    {
+      "id": "acer-swift-14-ai",
+      "brand": "Acer",
+      "model": "Swift 14 AI",
+      "cpu": "Intel Core Ultra 7 258V",
+      "gpu": "Integrated Intel Arc",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14\" WUXGA IPS",
+      "screenInch": 14.0,
+      "battery": "12h",
+      "weightKg": 1.3,
+      "os": "Windows 11",
+      "colors": [
+        "Silver",
+        "Blue"
+      ],
+      "priceUsd": 599.0,
+      "categories": [
+        "budget",
+        "student"
+      ],
+      "year": 2024,
+      "score": 4.3,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 599.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "acer-swift-go-14",
+      "brand": "Acer",
+      "model": "Swift Go 14 SFG14-73",
+      "cpu": "Intel Core Ultra 7 155H",
+      "gpu": "Integrated Intel Arc",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14\" 2.2K touchscreen",
+      "screenInch": 14.0,
+      "battery": "13h",
+      "weightKg": 1.32,
+      "os": "Windows 11",
+      "colors": [
+        "Silver"
+      ],
+      "priceUsd": 1050.0,
+      "categories": [
+        "student"
+      ],
+      "year": 2024,
+      "score": 4.4,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1050.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "surface-laptop-7-138",
+      "brand": "Microsoft",
+      "model": "Surface Laptop 7 13.8",
+      "cpu": "Snapdragon X Elite",
+      "gpu": "Integrated Adreno",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "13.8\" 2304x1536 120Hz touchscreen",
+      "screenInch": 13.8,
+      "battery": "20h",
+      "weightKg": 1.34,
+      "os": "Windows 11",
+      "colors": [
+        "Platinum",
+        "Black",
+        "Sapphire",
+        "Dune"
+      ],
+      "priceUsd": 1299.0,
+      "categories": [
+        "ultrabook"
+      ],
+      "year": 2024,
+      "score": 4.6,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1299.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "hp-omnibook-5-14",
+      "brand": "HP",
+      "model": "OmniBook 5 14",
+      "cpu": "Snapdragon X Plus",
+      "gpu": "Integrated Adreno",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14\" 2K IPS",
+      "screenInch": 14.0,
+      "battery": "34h (manufacturer claim)",
+      "weightKg": 1.29,
+      "os": "Windows 11",
+      "colors": [
+        "Silver",
+        "Blue"
+      ],
+      "priceUsd": 850.0,
+      "categories": [
+        "budget",
+        "student"
+      ],
+      "year": 2025,
+      "score": 4.4,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 850.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2025-01-15"
+        }
+      ]
+    },
+    {
+      "id": "asus-zenbook-s14",
+      "brand": "ASUS",
+      "model": "Zenbook S14",
+      "cpu": "Intel Core Ultra 7 258V",
+      "gpu": "Integrated Intel Arc",
+      "dedicatedGpu": false,
+      "ramGb": 32,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "14\" 3K OLED",
+      "screenInch": 14.0,
+      "battery": "14h",
+      "weightKg": 1.2,
+      "os": "Windows 11",
+      "colors": [
+        "Scandinavian White",
+        "Zumaia Gray"
+      ],
+      "priceUsd": 1900.0,
+      "categories": [
+        "ultrabook"
+      ],
+      "year": 2024,
+      "score": 4.6,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1900.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-legion-pro-5-16-2025",
+      "brand": "Lenovo",
+      "model": "Legion Pro 5 16 Gen 10",
+      "cpu": "AMD Ryzen 9 9955HX",
+      "gpu": "NVIDIA RTX 5070",
+      "dedicatedGpu": true,
+      "ramGb": 32,
+      "storageGb": 2048,
+      "storageLabel": "2TB SSD",
+      "display": "16\" 2560x1600 OLED 165Hz",
+      "screenInch": 16.0,
+      "battery": "80Wh",
+      "weightKg": 2.3,
+      "os": "Windows 11",
+      "colors": [
+        "Eclipse Black"
+      ],
+      "priceUsd": 1899.0,
+      "categories": [
+        "gaming"
+      ],
+      "year": 2025,
+      "score": 4.3,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1899.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2025-01-15"
+        }
+      ]
+    },
+    {
+      "id": "hp-victus-15-2025",
+      "brand": "HP",
+      "model": "Victus 15 fb3000",
+      "cpu": "AMD Ryzen 7 7445HS",
+      "gpu": "NVIDIA RTX 4050",
+      "dedicatedGpu": true,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "15.6\" 1920x1080 IPS 144Hz",
+      "screenInch": 15.6,
+      "battery": "70Wh / 12h (manufacturer claim)",
+      "weightKg": 2.3,
+      "os": "Windows 11",
+      "colors": [
+        "Mica Silver",
+        "Performance Blue",
+        "Ceramic White"
+      ],
+      "priceUsd": 950.0,
+      "categories": [
+        "gaming",
+        "budget"
+      ],
+      "year": 2025,
+      "score": 3.9,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 950.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2025-01-15"
+        }
+      ]
+    },
+    {
+      "id": "acer-nitro-v-15",
+      "brand": "Acer",
+      "model": "Nitro V 15 ANV15-51",
+      "cpu": "Intel Core i7-13620H",
+      "gpu": "NVIDIA RTX 4050",
+      "dedicatedGpu": true,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "15.6\" 1920x1080 IPS 144Hz",
+      "screenInch": 15.6,
+      "battery": "57Wh",
+      "weightKg": 2.11,
+      "os": "Windows 11",
+      "colors": [
+        "Obsidian Black"
+      ],
+      "priceUsd": 1000.0,
+      "categories": [
+        "gaming",
+        "budget"
+      ],
+      "year": 2024,
+      "score": 4.0,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1000.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "msi-katana-15-b13v",
+      "brand": "MSI",
+      "model": "Katana 15 B13V",
+      "cpu": "Intel Core i7-13620H",
+      "gpu": "NVIDIA RTX 4060",
+      "dedicatedGpu": true,
+      "ramGb": 16,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "15.6\" 1920x1080 IPS 144Hz",
+      "screenInch": 15.6,
+      "battery": "53.5Wh",
+      "weightKg": 2.25,
+      "os": "Windows 11",
+      "colors": [
+        "Black"
+      ],
+      "priceUsd": 1299.0,
+      "categories": [
+        "gaming"
+      ],
+      "year": 2024,
+      "score": 3.8,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1299.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "gigabyte-g5-2024",
+      "brand": "Gigabyte",
+      "model": "G5 KF5 2024",
+      "cpu": "Intel Core i7-13620H",
+      "gpu": "NVIDIA RTX 4060",
+      "dedicatedGpu": true,
+      "ramGb": 16,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "15.6\" 1920x1080 IPS 144Hz",
+      "screenInch": 15.6,
+      "battery": "54Wh",
+      "weightKg": 2.02,
+      "os": "Windows 11",
+      "colors": [
+        "Black"
+      ],
+      "priceUsd": 899.0,
+      "categories": [
+        "gaming",
+        "budget"
+      ],
+      "year": 2024,
+      "score": 3.7,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 899.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "dell-xps-14-9440",
+      "brand": "Dell",
+      "model": "XPS 14 9440",
+      "cpu": "Intel Core Ultra 7 155H",
+      "gpu": "Integrated Intel Arc",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14.5\" 1920x1200 IPS 120Hz",
+      "screenInch": 14.5,
+      "battery": "70Wh / 21h (manufacturer claim)",
+      "weightKg": 1.68,
+      "os": "Windows 11",
+      "colors": [
+        "Platinum",
+        "Graphite"
+      ],
+      "priceUsd": 1499.0,
+      "categories": [
+        "ultrabook",
+        "business"
+      ],
+      "year": 2024,
+      "score": 4.2,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1499.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "thinkpad-t14-gen-5",
+      "brand": "Lenovo",
+      "model": "ThinkPad T14 Gen 5",
+      "cpu": "Intel Core Ultra 7 155U",
+      "gpu": "Integrated Intel Graphics",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14\" 1920x1200 IPS 60Hz",
+      "screenInch": 14.0,
+      "battery": "52.5Wh",
+      "weightKg": 1.31,
+      "os": "Windows 11 Pro",
+      "colors": [
+        "Eclipse Black",
+        "Luna Grey"
+      ],
+      "priceUsd": 1499.0,
+      "categories": [
+        "business"
+      ],
+      "year": 2024,
+      "score": 4.1,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1499.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "hp-elitebook-840-g11",
+      "brand": "HP",
+      "model": "EliteBook 840 G11",
+      "cpu": "Intel Core Ultra 7 165U",
+      "gpu": "Integrated Intel Graphics",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14\" 1920x1200 IPS 60Hz",
+      "screenInch": 14.0,
+      "battery": "56Wh / 15h (manufacturer claim)",
+      "weightKg": 1.41,
+      "os": "Windows 11 Pro",
+      "colors": [
+        "Natural Silver"
+      ],
+      "priceUsd": 1399.0,
+      "categories": [
+        "business"
+      ],
+      "year": 2024,
+      "score": 4.1,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1399.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "samsung-galaxy-book5-pro-14",
+      "brand": "Samsung",
+      "model": "Galaxy Book5 Pro 14",
+      "cpu": "Intel Core Ultra 7 256V",
+      "gpu": "Integrated Intel Arc",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14\" 2880x1800 AMOLED touchscreen 120Hz",
+      "screenInch": 14.0,
+      "battery": "63.1Wh / 21h (manufacturer claim)",
+      "weightKg": 1.23,
+      "os": "Windows 11",
+      "colors": [
+        "Gray"
+      ],
+      "priceUsd": 1449.0,
+      "categories": [
+        "ultrabook"
+      ],
+      "year": 2025,
+      "score": 4.4,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1449.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2025-01-15"
+        }
+      ]
+    },
+    {
+      "id": "lg-gram-14-2024",
+      "brand": "LG",
+      "model": "gram 14 14Z90S",
+      "cpu": "Intel Core Ultra 7 155H",
+      "gpu": "Integrated Intel Arc",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14\" 1920x1200 IPS 60Hz",
+      "screenInch": 14.0,
+      "battery": "72Wh",
+      "weightKg": 1.12,
+      "os": "Windows 11 Pro",
+      "colors": [
+        "Obsidian Black"
+      ],
+      "priceUsd": 1299.0,
+      "categories": [
+        "ultrabook"
+      ],
+      "year": 2024,
+      "score": 4.3,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1299.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "huawei-matebook-x-pro-2024",
+      "brand": "Huawei",
+      "model": "MateBook X Pro 2024",
+      "cpu": "Intel Core Ultra 7 155H",
+      "gpu": "Integrated Intel Arc",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "14.2\" 3120x2080 OLED touchscreen 120Hz",
+      "screenInch": 14.2,
+      "battery": "70Wh / 11h (manufacturer claim)",
+      "weightKg": 0.98,
+      "os": "Windows 11",
+      "colors": [
+        "Morandi Blue",
+        "White",
+        "Black"
+      ],
+      "priceUsd": 2000.0,
+      "categories": [
+        "ultrabook"
+      ],
+      "year": 2024,
+      "score": 4.5,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 2000.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-yoga-slim-7x",
+      "brand": "Lenovo",
+      "model": "Yoga Slim 7x",
+      "cpu": "Snapdragon X Elite X1E-78-100",
+      "gpu": "Integrated Adreno",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14.5\" 2944x1840 OLED touchscreen 90Hz",
+      "screenInch": 14.5,
+      "battery": "70Wh / 23.8h (manufacturer claim)",
+      "weightKg": 1.28,
+      "os": "Windows 11",
+      "colors": [
+        "Cosmic Blue"
+      ],
+      "priceUsd": 1199.0,
+      "categories": [
+        "ultrabook"
+      ],
+      "year": 2024,
+      "score": 4.4,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1199.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "asus-vivobook-s-15-s5507",
+      "brand": "ASUS",
+      "model": "Vivobook S 15 S5507",
+      "cpu": "Snapdragon X Elite X1E-78-100",
+      "gpu": "Integrated Adreno",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "15.6\" 2880x1620 OLED 120Hz",
+      "screenInch": 15.6,
+      "battery": "70Wh / 18h (manufacturer claim)",
+      "weightKg": 1.42,
+      "os": "Windows 11",
+      "colors": [
+        "Cool Silver"
+      ],
+      "priceUsd": 1299.0,
+      "categories": [
+        "ultrabook",
+        "student"
+      ],
+      "year": 2024,
+      "score": 4.3,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1299.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "razer-blade-14-2024",
+      "brand": "Razer",
+      "model": "Blade 14 2024",
+      "cpu": "AMD Ryzen 9 8945HS",
+      "gpu": "NVIDIA RTX 4070",
+      "dedicatedGpu": true,
+      "ramGb": 32,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "14\" 2560x1600 IPS 240Hz",
+      "screenInch": 14.0,
+      "battery": "68.1Wh / 10h (manufacturer claim)",
+      "weightKg": 1.84,
+      "os": "Windows 11",
+      "colors": [
+        "Black",
+        "Mercury"
+      ],
+      "priceUsd": 2699.0,
+      "categories": [
+        "gaming"
+      ],
+      "year": 2024,
+      "score": 4.4,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 2699.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "framework-laptop-13-ultra",
+      "brand": "Framework",
+      "model": "Laptop 13 Core Ultra Series 1",
+      "cpu": "Intel Core Ultra 5 125H",
+      "gpu": "Integrated Intel Arc",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "13.5\" 2256x1504 IPS 60Hz",
+      "screenInch": 13.5,
+      "battery": "61Wh",
+      "weightKg": 1.3,
+      "os": "Windows 11",
+      "colors": [
+        "Silver"
+      ],
+      "priceUsd": 1099.0,
+      "categories": [
+        "ultrabook",
+        "student"
+      ],
+      "year": 2024,
+      "score": 4.2,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1099.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "macbook-pro-16-m4-pro",
+      "brand": "Apple",
+      "model": "MacBook Pro 16 M4 Pro",
+      "cpu": "Apple M4 Pro 14-core",
+      "gpu": "Integrated 20-core GPU",
+      "dedicatedGpu": false,
+      "ramGb": 24,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "16.2\" 3456x2234 Liquid Retina XDR 120Hz",
+      "screenInch": 16.2,
+      "battery": "100Wh / 24h (manufacturer claim)",
+      "weightKg": 2.14,
+      "os": "macOS",
+      "colors": [
+        "Silver",
+        "Space Black"
+      ],
+      "priceUsd": 2499.0,
+      "categories": [
+        "business"
+      ],
+      "year": 2024,
+      "score": 4.9,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 2499.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "asus-rog-flow-z13-2025",
+      "brand": "ASUS",
+      "model": "ROG Flow Z13 2025 GZ302",
+      "cpu": "AMD Ryzen AI Max+ 395",
+      "gpu": "Integrated Radeon 8060S",
+      "dedicatedGpu": false,
+      "ramGb": 32,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "13.4\" 2560x1600 180Hz touchscreen",
+      "screenInch": 13.4,
+      "battery": "70Wh / 10h (manufacturer claim)",
+      "weightKg": 1.2,
+      "os": "Windows 11",
+      "colors": [
+        "Black"
+      ],
+      "priceUsd": 2099.0,
+      "categories": [
+        "gaming"
+      ],
+      "year": 2025,
+      "score": 4.3,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 2099.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2025-01-15"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-ideapad-slim-5-14",
+      "brand": "Lenovo",
+      "model": "IdeaPad Slim 5 14IMH9",
+      "cpu": "Intel Core Ultra 5 125H",
+      "gpu": "Integrated Intel Arc",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14\" 1920x1200 OLED 60Hz",
+      "screenInch": 14.0,
+      "battery": "57Wh",
+      "weightKg": 1.46,
+      "os": "Windows 11",
+      "colors": [
+        "Luna Grey",
+        "Cosmic Blue"
+      ],
+      "priceUsd": 999.0,
+      "categories": [
+        "ultrabook",
+        "student"
+      ],
+      "year": 2024,
+      "score": 4.4,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 999.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "hp-pavilion-15-2024",
+      "brand": "HP",
+      "model": "Pavilion 15 eg3027TU",
+      "cpu": "Intel Core i5-1335U",
+      "gpu": "Integrated Intel Iris Xe",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "15.6\" 1920x1080 IPS touchscreen 60Hz",
+      "screenInch": 15.6,
+      "battery": "41Wh / 8h",
+      "weightKg": 1.75,
+      "os": "Windows 11",
+      "colors": [
+        "Natural Silver"
+      ],
+      "priceUsd": 749.0,
+      "categories": [
+        "student",
+        "budget"
+      ],
+      "year": 2024,
+      "score": 4.0,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 749.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "dell-inspiron-14-7440",
+      "brand": "Dell",
+      "model": "Inspiron 14 2-in-1 7440",
+      "cpu": "Intel Core Ultra 5 125U",
+      "gpu": "Integrated Intel Graphics",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14\" 1920x1200 touchscreen 60Hz",
+      "screenInch": 14.0,
+      "battery": "54Wh",
+      "weightKg": 1.71,
+      "os": "Windows 11",
+      "colors": [
+        "Platinum Silver",
+        "Ice Blue"
+      ],
+      "priceUsd": 799.0,
+      "categories": [
+        "student"
+      ],
+      "year": 2024,
+      "score": 4.1,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 799.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "acer-aspire-5-a515",
+      "brand": "Acer",
+      "model": "Aspire 5 A515-58M",
+      "cpu": "Intel Core i5-1335U",
+      "gpu": "Integrated Intel Iris Xe",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "15.6\" 1920x1080 IPS 60Hz",
+      "screenInch": 15.6,
+      "battery": "50Wh",
+      "weightKg": 1.75,
+      "os": "Windows 11",
+      "colors": [
+        "Steel Gray"
+      ],
+      "priceUsd": 699.0,
+      "categories": [
+        "budget",
+        "student"
+      ],
+      "year": 2024,
+      "score": 4.0,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 699.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "asus-tuf-a15-2024",
+      "brand": "ASUS",
+      "model": "TUF Gaming A15 FA507UV",
+      "cpu": "AMD Ryzen 7 8845HS",
+      "gpu": "NVIDIA RTX 4060",
+      "dedicatedGpu": true,
+      "ramGb": 16,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "15.6\" 1920x1080 IPS 144Hz",
+      "screenInch": 15.6,
+      "battery": "90Wh / 11h",
+      "weightKg": 2.2,
+      "os": "Windows 11",
+      "colors": [
+        "Mecha Gray"
+      ],
+      "priceUsd": 1399.0,
+      "categories": [
+        "gaming"
+      ],
+      "year": 2024,
+      "score": 4.4,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1399.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-loq-15",
+      "brand": "Lenovo",
+      "model": "LOQ 15 15IAX9",
+      "cpu": "Intel Core i5-12450HX",
+      "gpu": "NVIDIA RTX 4050",
+      "dedicatedGpu": true,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "15.6\" 1920x1080 IPS 144Hz",
+      "screenInch": 15.6,
+      "battery": "60Wh / 5h",
+      "weightKg": 2.38,
+      "os": "Windows 11",
+      "colors": [
+        "Luna Grey"
+      ],
+      "priceUsd": 949.0,
+      "categories": [
+        "gaming",
+        "budget"
+      ],
+      "year": 2024,
+      "score": 4.0,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 949.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "msi-thin-15",
+      "brand": "MSI",
+      "model": "Thin 15 B13V",
+      "cpu": "Intel Core i7-13620H",
+      "gpu": "NVIDIA RTX 4050",
+      "dedicatedGpu": true,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "15.6\" 1920x1080 IPS 144Hz",
+      "screenInch": 15.6,
+      "battery": "52.4Wh",
+      "weightKg": 1.86,
+      "os": "Windows 11",
+      "colors": [
+        "Cosmos Gray"
+      ],
+      "priceUsd": 1170.0,
+      "categories": [
+        "gaming"
+      ],
+      "year": 2024,
+      "score": 4.1,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1170.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "dell-g15-5530",
+      "brand": "Dell",
+      "model": "G15 5530",
+      "cpu": "Intel Core i7-13650HX",
+      "gpu": "NVIDIA RTX 4060",
+      "dedicatedGpu": true,
+      "ramGb": 16,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "15.6\" 1920x1080 IPS 165Hz",
+      "screenInch": 15.6,
+      "battery": "86Wh / 6h",
+      "weightKg": 2.81,
+      "os": "Windows 11",
+      "colors": [
+        "Dark Shadow Grey"
+      ],
+      "priceUsd": 1299.0,
+      "categories": [
+        "gaming"
+      ],
+      "year": 2023,
+      "score": 4.2,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1299.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2023-01-15"
+        }
+      ]
+    },
+    {
+      "id": "hp-omen-16-2024",
+      "brand": "HP",
+      "model": "OMEN 16 wf0000",
+      "cpu": "Intel Core i7-14700HX",
+      "gpu": "NVIDIA RTX 4060",
+      "dedicatedGpu": true,
+      "ramGb": 16,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "16.1\" 1920x1080 IPS 165Hz",
+      "screenInch": 16.1,
+      "battery": "83Wh / 5h",
+      "weightKg": 2.39,
+      "os": "Windows 11",
+      "colors": [
+        "Shadow Black"
+      ],
+      "priceUsd": 1299.0,
+      "categories": [
+        "gaming"
+      ],
+      "year": 2024,
+      "score": 4.3,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1299.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "samsung-galaxy-book4-edge-14",
+      "brand": "Samsung",
+      "model": "Galaxy Book4 Edge 14",
+      "cpu": "Snapdragon X Elite X1E-80-100",
+      "gpu": "Integrated Adreno",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14\" 2880x1800 AMOLED touchscreen 120Hz",
+      "screenInch": 14.0,
+      "battery": "55.9Wh / 18h (manufacturer claim)",
+      "weightKg": 1.16,
+      "os": "Windows 11",
+      "colors": [
+        "Sapphire Blue"
+      ],
+      "priceUsd": 1350.0,
+      "categories": [
+        "ultrabook"
+      ],
+      "year": 2024,
+      "score": 4.5,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1350.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "surface-laptop-7-15",
+      "brand": "Microsoft",
+      "model": "Surface Laptop 7 15",
+      "cpu": "Snapdragon X Elite X1E-80-100",
+      "gpu": "Integrated Adreno",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 256,
+      "storageLabel": "256GB SSD",
+      "display": "15\" 2496x1664 touchscreen 120Hz",
+      "screenInch": 15.0,
+      "battery": "66Wh / 15h",
+      "weightKg": 1.66,
+      "os": "Windows 11",
+      "colors": [
+        "Platinum",
+        "Black"
+      ],
+      "priceUsd": 1299.0,
+      "categories": [
+        "ultrabook"
+      ],
+      "year": 2024,
+      "score": 4.6,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1299.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "thinkpad-x1-yoga-g8",
+      "brand": "Lenovo",
+      "model": "ThinkPad X1 Yoga Gen 8",
+      "cpu": "Intel Core i7-1355U",
+      "gpu": "Integrated Intel Iris Xe",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageLabel": "512GB SSD",
+      "display": "14\" 1920x1200 IPS touchscreen 60Hz",
+      "screenInch": 14.0,
+      "battery": "57Wh / 14h",
+      "weightKg": 1.38,
+      "os": "Windows 11 Pro",
+      "colors": [
+        "Storm Grey"
+      ],
+      "priceUsd": 1859.0,
+      "categories": [
+        "business"
+      ],
+      "year": 2023,
+      "score": 4.5,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1859.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2023-01-15"
+        }
+      ]
+    },
+    {
+      "id": "hp-spectre-x360-14-2024",
+      "brand": "HP",
+      "model": "Spectre x360 14 eu0000",
+      "cpu": "Intel Core Ultra 7 155H",
+      "gpu": "Integrated Intel Arc",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "14\" 2880x1800 OLED touchscreen 120Hz",
+      "screenInch": 14.0,
+      "battery": "68Wh / 11h",
+      "weightKg": 1.44,
+      "os": "Windows 11",
+      "colors": [
+        "Nightfall Black",
+        "Natural Silver"
+      ],
+      "priceUsd": 1499.0,
+      "categories": [
+        "business",
+        "ultrabook"
+      ],
+      "year": 2024,
+      "score": 4.6,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1499.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "dell-xps-16-9640",
+      "brand": "Dell",
+      "model": "XPS 16 9640",
+      "cpu": "Intel Core Ultra 7 155H",
+      "gpu": "NVIDIA RTX 4060",
+      "dedicatedGpu": true,
+      "ramGb": 32,
+      "storageGb": 1024,
+      "storageLabel": "1TB SSD",
+      "display": "16.3\" 3840x2400 OLED touchscreen 90Hz",
+      "screenInch": 16.3,
+      "battery": "99.5Wh",
+      "weightKg": 2.2,
+      "os": "Windows 11",
+      "colors": [
+        "Platinum",
+        "Graphite"
+      ],
+      "priceUsd": 3399.0,
+      "categories": [
+        "business"
+      ],
+      "year": 2024,
+      "score": 4.7,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 3399.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": "macbook-air-15-m3",
+      "brand": "Apple",
+      "model": "MacBook Air 15 M3",
+      "cpu": "Apple M3 8-core",
+      "gpu": "Integrated 10-core GPU",
+      "dedicatedGpu": false,
+      "ramGb": 16,
+      "storageGb": 256,
+      "storageLabel": "256GB SSD",
+      "display": "15.3\" 2880x1864 Liquid Retina 60Hz",
+      "screenInch": 15.3,
+      "battery": "66.5Wh / 18h",
+      "weightKg": 1.51,
+      "os": "macOS",
+      "colors": [
+        "Silver",
+        "Starlight",
+        "Space Gray",
+        "Midnight"
+      ],
+      "priceUsd": 1299.0,
+      "categories": [
+        "ultrabook",
+        "student"
+      ],
+      "year": 2024,
+      "score": 4.7,
+      "isCustom": false,
+      "priceHistory": [
+        {
+          "usd": 1299.0,
+          "syp": null,
+          "shop": "Launch reference price",
+          "date": "2024-01-15"
+        }
+      ]
+    }
+  ]
+}
